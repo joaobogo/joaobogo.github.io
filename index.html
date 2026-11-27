@@ -175,8 +175,34 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mute);font-si
 <section class="band metrics" id="metricas"><div class="wrap">
  <span class="kick">Mensuração</span>
  <h2>Métricas do site <span class="y">(Google Analytics 4)</span></h2>
- <p>Este site tem o Google Analytics 4 instalado. Abaixo, a comprovação do caminho de configuração e três métricas reais coletadas.</p>
- <div id="metrics-content"><p><i>Comprovação sendo atualizada.</i></p></div>
+ <p>Este site tem o Google Analytics 4 instalado. Abaixo, três métricas reais coletadas e a comprovação de cada etapa do caminho de configuração.</p>
+ <div id="metrics-content">
+ <div class="mgrid">
+  <div class="card"><b>1</b><h3>Usuário ativo</h3><p>Usuários ativos nos últimos 30 minutos (relatório em tempo real), vindo de Curitiba, PR.</p></div>
+  <div class="card"><b>1</b><h3>Visualização de página</h3><p>Visualizações da página “Economia da Atenção — Você é o produto”.</p></div>
+  <div class="card"><b>5</b><h3>Tipos de evento</h3><p>first_visit, page_view, scroll, session_start e o evento personalizado <b>teste_atencao</b>, disparado pelo teste interativo deste site.</p></div>
+ </div>
+ <p style="font-size:14px;color:var(--mute)">Métricas reais coletadas pelo Google Analytics 4 em 27/11/2026, logo após a publicação do site. A propriedade continua coletando dados a cada nova visita.</p>
+ <h3 style="margin-top:34px">O caminho da configuração, passo a passo</h3>
+ <div class="steps">
+  <figure><img src="assets/ga/01_conta.jpg" alt="Criação da conta no Google Analytics"><figcaption><b>1. Criar a conta do GA.</b> Conta “Economia da Atenção — Projeto Acadêmico”.</figcaption></figure>
+  <figure><img src="assets/ga/02_propriedade.jpg" alt="Criação da propriedade"><figcaption><b>2. Criar a propriedade.</b> “Site Economia da Atenção”, fuso horário de São Paulo.</figcaption></figure>
+  <figure><img src="assets/ga/03_fluxo.jpg" alt="Criação do fluxo de dados da Web"><figcaption><b>3. Criar o fluxo de dados.</b> Fluxo da Web com o link do site já publicado.</figcaption></figure>
+  <figure><img src="assets/ga/05_id_metrica.jpg" alt="ID da métrica G-HJ4GFLGGD5"><figcaption><b>4. Obter a ID.</b> ID da métrica <b>G-HJ4GFLGGD5</b> (código do fluxo 16431298079).</figcaption></figure>
+  <figure><img src="assets/ga/04_tag.jpg" alt="Tag do Google para instalação"><figcaption><b>5. Instalar a tag.</b> A tag do Google foi inserida no &lt;head&gt; do site (código abaixo).</figcaption></figure>
+  <figure><img src="assets/ga/06_tempo_real.jpg" alt="Relatório em tempo real com 1 usuário ativo"><figcaption><b>6. Ativar e conferir.</b> Relatório em tempo real recebendo a visita.</figcaption></figure>
+  <figure><img src="assets/ga/07_eventos.jpg" alt="Contagem de eventos no tempo real"><figcaption><b>7. Ver os dados.</b> Visualizações por página e contagem de eventos, incluindo teste_atencao.</figcaption></figure>
+  <figure><img src="assets/ga/03b_fluxo_criado.jpg" alt="Fluxo de dados criado"><figcaption><b>Fluxo criado</b> para https://joaobogo.github.io/economia-da-atencao.</figcaption></figure>
+ </div>
+ <h3 style="margin-top:34px">Código instalado no site</h3>
+ <pre style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:14px;color:#D6D6DE;overflow-x:auto">&lt;script async src="https://www.googletagmanager.com/gtag/js?id=G-HJ4GFLGGD5"&gt;&lt;/script&gt;
+&lt;script&gt;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HJ4GFLGGD5');
+&lt;/script&gt;</pre>
+</div>
 </div></section>
 
 <section class="band" id="referencias"><div class="wrap">
