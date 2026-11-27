@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economia da Atenção — Você é o produto</title>
+<meta name="description" content="Economia da atenção explicada pela lógica da cultura pop e digital: meme, GIF, vídeo, áudio e um teste interativo.">
+<meta property="og:title" content="Você não é o cliente. Você é o produto.">
+<meta property="og:description" content="Economia da atenção explicada pela cultura pop: meme, GIF, vídeo, áudio e um teste interativo.">
+<meta property="og:image" content="assets/og.jpg">
+<!-- Google tag (Google Analytics 4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P7TKF37X"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B0F;--card:#16161D;--line:#262631;--ink:#F4F4F7;--mute:#A1A1B0;--pk:#FF2D55;--y:#FFD60A;--vi:#5E5CE6}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--y)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+h1,h2,h3{font-weight:900;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,56px);margin-bottom:18px}
+h3{font-size:24px;letter-spacing:-.02em;margin-bottom:8px}
+p{max-width:68ch;color:#D6D6DE;margin-bottom:16px}
+.pk{color:var(--pk)}.y{color:var(--y)}
+.kick{display:inline-block;font-weight:800;font-size:14px;color:var(--y);margin-bottom:14px}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,11,15,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav b{flex:none;font-weight:900;letter-spacing:-.02em;margin-right:auto;padding-right:16px}
+nav a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;font-weight:600}
+nav a:hover{color:#fff}
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:clamp(48px,8vw,110px) 0 clamp(56px,8vw,100px)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 40%,rgba(255,45,85,.38),transparent 45%),radial-gradient(circle at 0% 100%,rgba(94,92,230,.28),transparent 45%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(52px,8.4vw,112px)}
+.hero p{font-size:20px;color:#C9C9D4;margin-top:26px}
+.cta{display:inline-flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{background:var(--pk);color:#fff;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:999px;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:#fff}
+.phone{justify-self:center;width:min(330px,100%);aspect-ratio:9/18.5;border-radius:48px;background:#15151C;border:10px solid #2A2A35;box-shadow:0 50px 120px rgba(255,45,85,.35);overflow:hidden;position:relative;padding:26px 14px}
+.clock{text-align:center;font-weight:200;font-size:64px;letter-spacing:-.02em;line-height:1}
+.date{text-align:center;color:var(--mute);font-size:14px;margin:4px 0 14px}
+#notifs{display:flex;flex-direction:column;gap:9px}
+.nt{background:rgba(255,255,255,.09);border-radius:18px;padding:11px 13px;font-size:13.5px;animation:drop .5s ease}
+.nt small{display:flex;justify-content:space-between;color:#9a9aa8;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.nt div{font-weight:600;margin-top:3px}
+@keyframes drop{from{opacity:0;transform:translateY(-14px) scale(.96)}to{opacity:1;transform:none}}
+/* BANDS */
+.band{padding:clamp(56px,8vw,110px) 0;border-top:1px solid var(--line)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card .n{font-size:40px;font-weight:900;color:var(--pk);line-height:1;margin-bottom:14px}
+.card p{font-size:15.5px;color:var(--mute);margin:0}
+.quote{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1.2;border-left:6px solid var(--pk);padding-left:24px;margin:30px 0;max-width:30ch;text-wrap:balance}
+.quote small{display:block;font-size:15px;font-weight:600;color:var(--mute);margin-top:10px;letter-spacing:0}
+.media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.media.flip>:first-child{order:2}
+.frame{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.frame img,.frame video{display:block;width:100%;height:auto}
+.tag{display:inline-block;background:var(--pk);color:#fff;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+.tag.y{background:var(--y);color:#111}.tag.v{background:var(--vi)}
+.audio{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.wave{display:flex;align-items:center;gap:3px;height:90px;margin-bottom:18px}
+.wave i{flex:1;background:var(--pk);border-radius:3px;opacity:.85;transition:height .15s}
+audio{width:100%}
+/* TEST */
+.test{background:linear-gradient(135deg,#1A1A24,#120E16);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,48px);position:relative;overflow:hidden;min-height:420px}
+.timer{font-size:clamp(72px,12vw,150px);font-weight:900;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+#popups{position:absolute;inset:0;pointer-events:none}
+.pop{position:absolute;pointer-events:auto;background:#fff;color:#111;border-radius:18px;padding:12px 16px;font-size:14px;font-weight:700;box-shadow:0 18px 40px rgba(0,0,0,.45);cursor:pointer;max-width:250px;animation:drop .35s ease;border:0;font-family:inherit;text-align:left}
+.pop small{display:block;color:#888;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+#result{margin-top:20px;font-size:20px;font-weight:700;min-height:30px}
+.tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.refs li{color:var(--mute);margin:0 0 10px 20px;max-width:80ch}
+.metrics img{width:100%;border-radius:18px;border:1px solid var(--line);display:block}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+.mgrid .card b{display:block;font-size:44px;font-weight:900;color:var(--y);line-height:1}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.steps figure{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px}
+.steps figcaption{font-size:14px;color:var(--mute);padding:10px 4px 2px}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mute);font-size:14px}
+@media(max-width:860px){.hero .wrap,.media{grid-template-columns:1fr}.media.flip>:first-child{order:0}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.tips,.mgrid,.steps{grid-template-columns:1fr}.phone{width:min(300px,100%)}}
+@media(max-width:520px){.grid4{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Economia da <span class="pk">Atenção</span></b>
+<a href="#conceito">Conceito</a><a href="#meme">Meme</a><a href="#gif">GIF</a><a href="#video">Vídeo</a><a href="#audio">Áudio</a><a href="#teste">Teste</a><a href="#metricas">Métricas</a></div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="kick">Economia da atenção · cultura pop e digital</span>
+  <h1>Você não é o cliente.<br><span class="pk">Você é o produto.</span></h1>
+  <p>Como apps, feeds e notificações transformam o seu tempo em mercadoria — explicado com um meme, um GIF, um vídeo, um áudio e um teste que mede a sua própria atenção.</p>
+  <div class="cta"><a class="btn" href="#teste">Fazer o teste de atenção</a><a class="btn ghost" href="#conceito">Entender o conceito</a></div>
+ </div>
+ <div class="phone" aria-hidden="true"><div class="clock" id="clock">23:58</div><div class="date">quinta-feira · só mais um vídeo</div><div id="notifs"></div></div>
+</div></header>
+
+<section class="band" id="conceito"><div class="wrap">
+ <span class="kick">O conceito</span>
+ <h2>Quando a informação é infinita, <span class="y">a atenção vira a moeda.</span></h2>
+ <p>Em 1971, o economista e prêmio Nobel Herbert Simon percebeu algo que hoje parece óbvio: a informação consome a atenção de quem a recebe. Por isso, <b>uma riqueza de informação cria uma pobreza de atenção</b>. Meio século depois, essa ideia virou modelo de negócio.</p>
+ <p>Instagram, TikTok e YouTube são gratuitos porque não vendem o aplicativo para você: <b>vendem a sua atenção para os anunciantes</b>. Cada segundo na tela vira dado, e cada dado vira um anúncio mais preciso. Davenport e Beck chamaram isso de <i>economia da atenção</i> (2001); Tim Wu chamou as empresas que vivem disso de <i>mercadores da atenção</i> (2016).</p>
+ <div class="quote">“Se você não está pagando pelo produto, você é o produto.”<small>Frase popular na internet que virou meme — e resume o tema.</small></div>
+ <h3>As 4 engrenagens que prendem você</h3>
+ <div class="grid4">
+  <div class="card"><div class="n">01</div><h3>Scroll infinito</h3><p>Criado em 2006 por Aza Raskin, acabou com o “fim da página”. Sem ponto final, não existe hora natural para parar.</p></div>
+  <div class="card"><div class="n">02</div><h3>Recompensa variável</h3><p>Como num caça-níquel: você nunca sabe se o próximo post será incrível. É a incerteza que faz você continuar.</p></div>
+  <div class="card"><div class="n">03</div><h3>Notificações</h3><p>Interrupções desenhadas para puxar você de volta ao app, várias vezes por hora, com cores e sons calculados.</p></div>
+  <div class="card"><div class="n">04</div><h3>Autoplay e algoritmo</h3><p>O próximo vídeo começa antes de você decidir se quer assistir. O algoritmo aprende o que segura você.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="meme"><div class="wrap media">
+ <div class="frame"><img src="assets/meme.png" alt="Meme: 'Eu: não tenho tempo pra ler um livro' e o relatório de tempo de uso do celular mostrando 7 h 12 min por dia"></div>
+ <div><span class="tag">Meme</span><h2>“Não tenho tempo.”</h2>
+ <p>O meme remixa um objeto que todo mundo conhece: o <b>relatório semanal de tempo de uso</b> do celular. A piada funciona porque expõe a contradição central da economia da atenção — o tempo existe, ele só já foi vendido.</p>
+ <p>Memes são a linguagem nativa da cultura digital: curtos, compartilháveis e feitos para capturar atenção em segundos. Ou seja, o próprio formato é um exemplo do tema.</p></div>
+</div></section>
+
+<section class="band" id="gif"><div class="wrap media flip">
+ <div class="frame"><img src="assets/scroll-infinito.gif" alt="GIF de um feed rolando sem parar enquanto um contador de tempo sobe"></div>
+ <div><span class="tag y">GIF</span><h2>O feed <span class="pk">não tem fundo.</span></h2>
+ <p>Um GIF não tem começo nem fim — ele se repete para sempre. Exatamente como o scroll infinito. Repare no contador: os minutos sobem, mas o conteúdo nunca acaba.</p>
+ <p>O inventor do scroll infinito, Aza Raskin, já disse publicamente que se arrepende da criação, justamente por ela remover os “pontos de parada” que o cérebro usava para decidir sair.</p></div>
+</div></section>
+
+<section class="band" id="video"><div class="wrap media">
+ <div class="frame"><video src="assets/video.mp4" poster="assets/poster.jpg" controls playsinline preload="metadata"></video></div>
+ <div><span class="tag v">Vídeo · 34 s</span><h2>O ciclo em 34 segundos.</h2>
+ <p>Notificação → recompensa → scroll → dados → anúncio → e começa tudo de novo. O vídeo usa a própria estética da internet — texto rápido, cortes secos, palavras piscando — até o momento do silêncio.</p>
+ <p>O número no meio do vídeo vem da pesquisadora Gloria Mark (<i>Attention Span</i>, 2023): em média, nossa atenção numa tela dura cerca de <b>47 segundos</b> antes de trocarmos de tarefa.</p></div>
+</div></section>
+
+<section class="band" id="audio"><div class="wrap media flip">
+ <div class="audio"><div class="wave" id="wave"></div><audio id="aud" src="assets/trilha.mp3" controls preload="metadata"></audio></div>
+ <div><span class="tag">Áudio · 34 s</span><h2>A trilha sonora de um dia comum.</h2>
+ <p>Coloque o fone. São 24 segundos de notificações que vão acelerando — curtidas, mensagens, vibrações, alertas — até um corte seco para o silêncio, e um único som calmo no final.</p>
+ <p><b>Como você se sentiu no silêncio?</b> Alívio ou vontade de pegar o celular? Essa sensação é a economia da atenção funcionando em você.</p></div>
+</div></section>
+
+<section class="band" id="teste"><div class="wrap">
+ <span class="kick">Interativo</span>
+ <h2>Quanto tempo você aguenta <span class="pk">sem clicar?</span></h2>
+ <p>Clique em começar e não toque em nenhuma notificação. Elas vão tentar roubar sua atenção. Vamos comparar o seu tempo com a média de 47 segundos.</p>
+ <div class="test" id="testbox">
+  <div class="timer" id="timer">0,0s</div>
+  <div id="result">Pronto para tentar?</div>
+  <div class="cta"><button class="btn" id="start">Começar o teste</button></div>
+  <div id="popups"></div>
+ </div>
+</div></section>
+
+<section class="band" id="saida"><div class="wrap">
+ <span class="kick">E agora?</span>
+ <h2>Pegue a sua atenção de volta.</h2>
+ <p>A palavra já diz tudo: a gente <b>presta</b> atenção — como quem paga. Algumas formas simples de escolher onde gastá-la:</p>
+ <div class="tips">
+  <div class="card"><h3>Desligue o barulho</h3><p>Deixe ativas só as notificações de pessoas, não de apps. Menos interrupções, menos recomeços.</p></div>
+  <div class="card"><h3>Crie pontos de parada</h3><p>Limites de tempo por app e tela em escala de cinza devolvem o “fim da página” que o feed tirou.</p></div>
+  <div class="card"><h3>Troque o automático</h3><p>Desative o autoplay e escolha o próximo vídeo de propósito. A decisão volta a ser sua.</p></div>
+ </div>
+</div></section>
+
+<section class="band metrics" id="metricas"><div class="wrap">
+ <span class="kick">Mensuração</span>
+ <h2>Métricas do site <span class="y">(Google Analytics 4)</span></h2>
+ <p>Este site tem o Google Analytics 4 instalado. Abaixo, a comprovação do caminho de configuração e três métricas reais coletadas.</p>
+ <div id="metrics-content"><p><i>Comprovação sendo atualizada.</i></p></div>
+</div></section>
+
+<section class="band" id="referencias"><div class="wrap">
+ <span class="kick">Referências</span>
+ <ol class="refs">
+  <li>SIMON, Herbert A. Designing organizations for an information-rich world. In: GREENBERGER, M. (org.). <i>Computers, Communications, and the Public Interest</i>. Baltimore: Johns Hopkins Press, 1971.</li>
+  <li>DAVENPORT, Thomas H.; BECK, John C. <i>The Attention Economy: Understanding the New Currency of Business</i>. Boston: Harvard Business School Press, 2001.</li>
+  <li>WU, Tim. <i>The Attention Merchants: The Epic Scramble to Get Inside Our Heads</i>. New York: Knopf, 2016.</li>
+  <li>MARK, Gloria. <i>Attention Span: A Groundbreaking Way to Restore Balance, Happiness and Productivity</i>. Toronto: Hanover Square Press, 2023.</li>
+  <li>EYAL, Nir. <i>Hooked: How to Build Habit-Forming Products</i>. New York: Portfolio, 2014.</li>
+ </ol>
+</div></section>
+
+<footer><div class="wrap">Economia da Atenção · projeto acadêmico · meme, GIF, vídeo e áudio criados para este site.</div></footer>
+
+<script>
+{
+const N=[["Instagram","maria_ curtiu sua foto"],["TikTok","Seu vídeo está bombando"],["WhatsApp","Grupo da Família: 47 mensagens"],["YouTube","Novo vídeo de um canal que você segue"],["X","Isso está em alta no Brasil"],["Tempo de uso","Média de 7 h 12 min por dia ↑ 38%"],["Loja","Oferta termina em 2 horas"],["Instagram","Você tem 12 novas notificações"]];
+const box=document.getElementById('notifs');let k=0,min=58;
+const add=()=>{const [a,b]=N[k%N.length];k++;const d=document.createElement('div');d.className='nt';const s=document.createElement('small');s.innerHTML='<span></span><span>agora</span>';s.firstChild.textContent=a;const t=document.createElement('div');t.textContent=b;d.append(s,t);box.prepend(d);while(box.children.length>7)box.lastChild.remove();};
+for(let i=0;i<4;i++)add();setInterval(add,2200);
+setInterval(()=>{min=(min+1)%60;document.getElementById('clock').textContent=(min<58?'00':'23')+':'+String(min).padStart(2,'0')},6000);
+
+const ev=(n,p)=>{try{gtag('event',n,p||{})}catch(e){}};
+document.querySelector('video').addEventListener('play',()=>ev('video_play',{video_title:'ciclo_da_atencao'}),{once:true});
+const aud=document.getElementById('aud');aud.addEventListener('play',()=>ev('audio_play',{audio_title:'trilha_da_atencao'}),{once:true});
+const wave=document.getElementById('wave');wave.innerHTML=Array.from({length:48},(_,i)=>`<i style="height:${20+Math.abs(Math.sin(i*.7))*60}%"></i>`).join('');
+let raf;const bars=[...wave.children];
+const anim=()=>{const p=aud.currentTime;bars.forEach((b,i)=>{const busy=p<24?Math.min(1,.2+p/24):(p<27.5?0.04:.25);b.style.height=(8+Math.abs(Math.sin(i*.9+p*(3+p)))*92*busy)+'%'});raf=requestAnimationFrame(anim)};
+aud.addEventListener('play',()=>{cancelAnimationFrame(raf);anim()});aud.addEventListener('pause',()=>cancelAnimationFrame(raf));
+
+const timer=document.getElementById('timer'),res=document.getElementById('result'),pops=document.getElementById('popups'),start=document.getElementById('start'),tb=document.getElementById('testbox');
+const bait=[["Instagram","Alguém comentou na sua foto 👀"],["WhatsApp","Mãe: me liga quando puder"],["TikTok","Esse vídeo é a sua cara"],["Promoção","Só hoje: 70% OFF"],["X","Você foi mencionado"],["YouTube","Ao vivo agora"],["Banco","Pix recebido"],["Notícias","URGENTE: veja o que aconteceu"]];
+let t0=0,run=false,iv,pv;
+const fmt=s=>s.toFixed(1).replace('.',',')+'s';
+const stop=(clicked)=>{if(!run)return;run=false;clearInterval(iv);clearTimeout(pv);const s=(performance.now()-t0)/1000;pops.innerHTML='';start.textContent='Tentar de novo';
+ const verdict=s>=47?'Você passou da média de 47 segundos. Raridade.':'A média numa tela é de 47 segundos. A notificação ganhou.';
+ res.textContent=(clicked?'Você clicou em “'+clicked+'” depois de '+fmt(s)+'. ':'Você parou em '+fmt(s)+'. ')+verdict;ev('teste_atencao',{segundos:Math.round(s),clicou:clicked?1:0});};
+const spawn=()=>{if(!run)return;const [a,b]=bait[Math.floor(Math.random()*bait.length)];const p=document.createElement('button');p.className='pop';const sm=document.createElement('small');sm.textContent=a;p.append(sm,document.createTextNode(b));const W=tb.clientWidth,H=tb.clientHeight;p.style.left=Math.max(10,Math.random()*(W-270))+'px';p.style.top=Math.max(10,Math.random()*(H-90))+'px';p.onclick=()=>stop(a);pops.append(p);if(pops.children.length>6)pops.firstChild.remove();const el=(performance.now()-t0)/1000;pv=setTimeout(spawn,Math.max(450,2600-el*45));};
+start.onclick=()=>{if(run){stop(null);return}run=true;t0=performance.now();res.textContent='Não clique nas notificações...';start.textContent='Parar';iv=setInterval(()=>timer.textContent=fmt((performance.now()-t0)/1000),100);pv=setTimeout(spawn,1500);ev('teste_iniciado');};
+}
+</script>
+</body>
+</html>
